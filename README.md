@@ -1,5 +1,5 @@
 # ETL PNCP para oportunidades de contratação
-
+LINK PARA A APRESENTAÇÃO: https://docs.google.com/presentation/d/1pc9PgvLycYPp47XXDM8YJLvaFk_K_Y2AVabVygwRkI4/edit?usp=sharing
 ## Descrição
 Este projeto implementa um pipeline ETL em Python para consumir dados da API do Portal Nacional de Contratações Públicas (PNCP), transformar os registros e persisti-los no MongoDB Atlas.
 
