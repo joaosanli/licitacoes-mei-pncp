@@ -6,7 +6,7 @@ import requests
 class PNCPExtractor:
     """Classe responsável pela extração de dados da API do PNCP."""
 
-    def __init__(self, base_url: str, timeout: int = 30):
+    def __init__(self, base_url: str, timeout: int = 60):
         """
         Inicializa o extrator.
 
